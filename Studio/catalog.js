@@ -776,5 +776,85 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s51",
+    "title": "Learning to Say No",
+    "section": "Boundaries and time off",
+    "script": "Sarah  My therapist says I need to start setting boundaries.\nHoward  Good for you.\nSarah  I'm practicing saying no. Ask me to do something.\nHoward  Could you take these down to Accounting?\nSarah  Sure.\nSarah stops and looks down at the folders. Howard is already back at work.",
+    "takes": [
+      {
+        "id": "49",
+        "label": "Original",
+        "name": "Sarah Fails Her Boundary Test_original.mp4",
+        "duration": 13.75,
+        "date": 1797291573953
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s52",
+    "title": "The Negativity Jar",
+    "section": "Boundaries and time off",
+    "script": "Sarah  I'm trying to be more positive at work.\nHoward  That's nice.\nSarah  Every time I say something negative about someone, I put a dollar in this jar.\nHoward  Did you get a chance to read my proposal?\nSarah puts a twenty in the jar. Howard lowers his proposal.",
+    "takes": [
+      {
+        "id": "50",
+        "label": "Original",
+        "name": "The Price of Honest Feedback_original.mp4",
+        "duration": 15.17,
+        "date": 1797291586349
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s53",
+    "title": "The Vacation Request",
+    "section": "Boundaries and time off",
+    "script": "Howard  How many vacation days do you have left?\nSarah  Three.\nHoward  Any plans?\nSarah  When are you doing that training on the new system?\nHoward  Tuesday, Wednesday and Thursday.\nSarah starts filling out her vacation request. Howard watches.",
+    "takes": [
+      {
+        "id": "51",
+        "label": "Original",
+        "name": "Strategic Use of Vacation Days_original.mp4",
+        "duration": 11.62,
+        "date": 1797291597816
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s54",
+    "title": "The Dog Camera",
+    "section": "Dogs and muffins",
+    "script": "Sarah  We bought one of those cameras to see what our dog does while we're at work.\nHoward  What does he do?\nSarah  He just sits by the front door waiting for me.\nHoward  Since when?\nSarah  Since I left.\nHoward  I'll cover it.\nHoward hands Sarah her bag and waits for her to leave.",
+    "takes": [
+      {
+        "id": "52",
+        "label": "Original",
+        "name": "Howard Covers for the Dog_original.mp4",
+        "duration": 15.17,
+        "date": 1797291610328
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s55",
+    "title": "The Homemade Muffins",
+    "section": "Dogs and muffins",
+    "script": "Sarah  Howard, did you try one of my homemade muffins?\nHoward  I did.\nSarah  I want your honest opinion.\nHoward  Are you planning on making them again?\nSarah  No.\nHoward  Then they were delicious.\nSarah looks down at the muffins. Howard takes a sip of coffee.",
+    "takes": [
+      {
+        "id": "53",
+        "label": "Original",
+        "name": "The Honest Office Muffin Review_original.mp4",
+        "duration": 13.75,
+        "date": 1797291622336
+      }
+    ],
+    "status": "review"
   }
 ];

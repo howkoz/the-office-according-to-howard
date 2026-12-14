@@ -618,3 +618,6 @@ select.control {
     height: max(350px, calc(100dvh - 245px));
   }
 }
+
+/* Sarah enters after playback starts, so avoid blending her still into the empty room. */
+.scene[data-id="s55"] video { transition: none; }
