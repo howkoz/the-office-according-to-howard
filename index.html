@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Skit Studio | The Office According to Howard</title>
+    <link rel="stylesheet" href="Studio/studio.css" />
+    <link rel="stylesheet" href="Studio/layout.css" />
+    <script src="Studio/icons.js" defer></script>
+    <script src="Studio/catalog.js" defer></script>
+    <script src="Studio/studio.js" defer></script>
+  </head>
+  <body>
+    <aside id="side">
+      <div class="brand">
+        <span class="logo" data-icon="Clapperboard"></span>Skit Studio<button
+          class="icon mobile"
+          data-action="menu"
+          aria-label="Close menu"
+          data-icon="X"
+        ></button>
+      </div>
+      <nav id="navigation" aria-label="Library"></nav>
+      <div class="utility">
+        <a href="The Office According to Howard - Script Catalog.docx" class="nav"
+          ><i data-icon="FileText"></i>Word catalog<i class="push" data-icon="ArrowUpRight"></i
+        ></a>
+        <button class="nav" data-action="backup"><i data-icon="HardDrive"></i>Backup & restore</button>
+        <div class="account">
+          <span class="avatar"></span>
+          <div><b>Howard Koziara</b><small id="storage">Local workspace</small></div>
+        </div>
+      </div>
+    </aside>
+    <div id="shade" data-action="menu"></div>
+    <main>
+      <header>
+        <button class="icon mobile" data-action="menu" aria-label="Open menu" data-icon="Menu"></button>
+        <div class="series">
+          <h1>The Office According to Howard</h1>
+          <div id="summary"></div>
+        </div>
+        <div class="search">
+          <i data-icon="Search"></i
+          ><input
+            type="search"
+            id="search"
+            placeholder="Search skits, dialogue..."
+            aria-label="Search skits, dialogue and notes"
+          /><kbd>/</kbd>
+        </div>
+        <button class="btn primary" data-action="new"><i data-icon="Plus"></i>New skit</button>
+      </header>
+      <div id="stage">
+        <section id="hero" aria-label="Featured skits"></section>
+        <div class="section-head">
+          <h2 id="sectionTitle"></h2>
+          <div class="tools">
+            <button class="btn thin" id="filterButton" data-action="filters">
+              <i data-icon="SlidersHorizontal"></i>Filters
+            </button>
+            <label class="select-wrap"
+              ><i data-icon="ArrowUpDown"></i>
+              <select id="sort" aria-label="Sort skits">
+                <option value="studio">Studio order</option>
+                <option value="newest">Newest first</option>
+                <option value="name">Title A-Z</option>
+                <option value="length">Longest first</option>
+                <option value="takes">Most takes</option>
+                <option value="catalog">Catalog order</option>
+              </select>
+            </label>
+            <div id="views">
+              <button
+                class="icon"
+                data-action="grid"
+                title="Grid view"
+                aria-label="Grid view"
+                data-icon="LayoutGrid"
+              ></button
+              ><button
+                class="icon"
+                data-action="list"
+                title="List view"
+                aria-label="List view"
+                data-icon="List"
+              ></button>
+            </div>
+          </div>
+        </div>
+        <section id="filters" hidden></section>
+        <div id="library"></div>
+      </div>
+    </main>
+    <dialog id="popup" aria-label="Skit details"></dialog>
+    <div role="status" id="toast"></div>
+    <noscript>Enable JavaScript to use this local library.</noscript>
+  </body>
+</html>

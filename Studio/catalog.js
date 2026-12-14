@@ -1,0 +1,604 @@
+const catalog = [
+  {
+    "id": "s1",
+    "title": "The Anonymous Survey",
+    "section": "The anonymous survey and annual reviews",
+    "script": "Sarah  Howard, on the anonymous survey, you said you were slightly concerned about confidentiality.\nHoward  I did.\nSarah  Do you still feel that way?\nHoward  Could you change ‘slightly’ to ‘extremely’?\nSarah starts to make the correction. Her pen stops mid-stroke. Howard waits.",
+    "takes": [
+      {
+        "id": "16",
+        "label": "Original",
+        "name": "The Not So Anonymous Survey_original.mp4",
+        "duration": 12.33,
+        "date": 1797283916597
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s2",
+    "title": "Employee Appreciation",
+    "section": "The anonymous survey and annual reviews",
+    "script": "Sarah  Howard, for employee appreciation, would you rather have a catered lunch or a gift basket?\nHoward  What’s the budget?\nSarah  Forty dollars a person. What would make you feel appreciated?\nHoward  Forty dollars.\nSarah checks her notebook. Howard offers her a slice of his orange. She looks at it.",
+    "takes": [
+      {
+        "id": "19",
+        "label": "Original",
+        "name": "The Price Of Appreciation_original.mp4",
+        "duration": 13.75,
+        "date": 1797283928319
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s3",
+    "title": "Meets Expectations",
+    "section": "The anonymous survey and annual reviews",
+    "script": "Sarah  Howard, three years in a row you’ve rated yourself ‘meets expectations.’\nHoward  That’s right.\nSarah  Don’t you ever want to exceed them?\nHoward  I did once.\nSarah  What happened?\nHoward  They raised ’em.\nSarah quietly checks the box Howard picked. He watches her do it.",
+    "takes": [
+      {
+        "id": "13",
+        "label": "Original",
+        "name": "The Cost of Exceeding Expectations_original.mp4",
+        "duration": 13.75,
+        "date": 1797283950385
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s4",
+    "title": "Greg’s Going-Away Gift",
+    "section": "Conversations at the desk",
+    "script": "Sarah  Howard, you already gave me twenty dollars for Greg’s going-away gift.\nHoward  I know.\nSarah  So what’s this twenty for?\nHoward  Give it to Greg.\nSarah  Why?\nHoward  He’s having second thoughts.\nSarah looks at the bill, then at Howard. He inches it closer.",
+    "takes": [
+      {
+        "id": "20",
+        "label": "Original",
+        "name": "The Price of Second Thoughts_original.mp4",
+        "duration": 12.33,
+        "date": 1797283960917
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s5",
+    "title": "You’re on Mute",
+    "section": "Conversations at the desk",
+    "script": "The Intentional Office Sigh. Howard faces Sarah from the start and answers her in profile.\nSarah  Howard, when Greg said, ‘Let’s go around the room,’ we all heard you sigh.\nHoward  I know.\nSarah  Oh. I thought you forgot to mute yourself.\nHoward  Sarah, I had to unmute myself.\nSarah starts to answer and stops. Howard waits, still facing her.",
+    "takes": [
+      {
+        "id": "15",
+        "label": "Original",
+        "name": "The Intentional Office Sigh_original.mp4",
+        "duration": 13.75,
+        "date": 1797283970925
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s6",
+    "title": "Out of Office",
+    "section": "Conversations at the desk",
+    "script": "Sarah  Howard, your out-of-office says to contact me if anything’s urgent.\nHoward  Correct.\nSarah  Well, what am I supposed to do if something comes up that I can’t fix?\nHoward  What would you normally do?\nSarah  I’d email you.\nHoward  Okay. Walk me through what happens next.\nSarah checks the laptop and looks back up at him. He waits for her answer.",
+    "takes": [
+      {
+        "id": "18",
+        "label": "Original",
+        "name": "The Out of Office Paradox_original.mp4",
+        "duration": 15.17,
+        "date": 1797283871377
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s7",
+    "title": "The Meeting About Meetings",
+    "section": "Tuesday meetings and green dashboards",
+    "script": "The recurring meeting version.\nCoworker  Howard, everyone’s saying we have too many meetings.\nHoward  I agree. I took care of it.\nCoworker  Really? What did you do?\nHoward  I set up a meeting about having fewer meetings.\nCoworker  When is it?\nHoward  Every Tuesday.",
+    "takes": [
+      {
+        "id": "34",
+        "label": "Original",
+        "name": "The Meeting About Meetings_original.mp4",
+        "duration": 15.17,
+        "date": 1797280046331
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s8",
+    "title": "Fewer Meetings",
+    "section": "Tuesday meetings and green dashboards",
+    "script": "Sarah  Howard, I canceled that Tuesday meeting like you asked.\nHoward  Good.\nSarah  Somebody just booked the same people for the same time.\nHoward  That was me.\nSarah  Why?\nHoward  Do you know how hard it is to get all those people together?\nSarah’s thumb hovers over the calendar. Howard waits, coffee in hand.",
+    "takes": [
+      {
+        "id": "14",
+        "label": "Original",
+        "name": "The Infinite Meeting Loop_original.mp4",
+        "duration": 15.17,
+        "date": 1797283881296
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s9",
+    "title": "Howard Picks the Colors",
+    "section": "Tuesday meetings and green dashboards",
+    "script": "The green dashboard version.\nCoworker  Okay, Howard, walk me through the dashboard.\nHoward  Sure. So everything’s green.\nCoworker  Oh, good. So everything’s fine?\nHoward  I didn’t say that.\nCoworker  Then what does green mean?\nHoward  It means I picked the colors.",
+    "takes": [
+      {
+        "id": "28",
+        "label": "Office take",
+        "name": "Howard Picks the Colors_original.mp4",
+        "duration": 14.46,
+        "date": 1797280822813
+      },
+      {
+        "id": "32",
+        "label": "Deadpan edit",
+        "name": "The Dashboard - deadpan with awkward silence (Claude).mp4",
+        "duration": 17.4,
+        "date": 1797281130432
+      },
+      {
+        "id": "33",
+        "label": "First take",
+        "name": "The Dashboard take 1 (Claude).mp4",
+        "duration": 13.61,
+        "date": 1797280475201
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s10",
+    "title": "The Dashboard",
+    "section": "Complaints, email and the Monday handoff",
+    "script": "Sarah  Howard, customer complaints are down a hundred percent.\nHoward  Yep.\nSarah  That’s incredible. What did you change?\nHoward  I moved the Contact Us button.\nSarah  Where did you move it?\nHoward  Somewhere pretty good, apparently.\nSarah searches for the button. Howard waits for her to find it.",
+    "takes": [
+      {
+        "id": "22",
+        "label": "Original",
+        "name": "The Vanishing Contact Button_original.mp4",
+        "duration": 13.75,
+        "date": 1797283904671
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s11",
+    "title": "Reply All",
+    "section": "Complaints, email and the Monday handoff",
+    "script": "Sarah  Howard, did you just reply all to nine hundred people?\nHoward  Yes.\nSarah  To tell them to stop replying all?\nHoward  Correct.\nSarah  How’s that going?\nHoward  So far, two hundred and fourteen people agree with me.\nOne email notification sounds.\nHoward  Fifteen.\nSarah closes her eyes. Howard looks up, pleased with the response.",
+    "takes": [],
+    "status": "draft"
+  },
+  {
+    "id": "s12",
+    "title": "Friday Howard vs. Monday Howard",
+    "section": "Complaints, email and the Monday handoff",
+    "script": "Friday  Hey, buddy. Left you a few things to finish.\nMonday  How many?\nFriday  Seventeen.\nMonday  Why didn’t you do them?\nFriday  Figured you’d be fresh. You had the whole weekend.\nMonday  You had the weekend. I just got here.\nFriday hides his car keys behind his back. Monday follows them with his eyes.",
+    "takes": [],
+    "status": "draft"
+  },
+  {
+    "id": "s13",
+    "title": "Howard Explains the AI Tool",
+    "section": "Explaining the AI tool",
+    "script": "Howard  And that’s how it works.\nCoworker  How does the AI tool work?\nHoward  I tell it what to check. It checks it.\nCoworker  Right, but how does it check?\nHoward  That’s the part I hired it for.\nHoward waits for another question. His coworker slowly lowers her hand.",
+    "takes": [
+      {
+        "id": "3",
+        "label": "Original",
+        "name": "Howard Explains the AI Tool_original.mp4",
+        "duration": 15.17,
+        "date": 1797283840313
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s14",
+    "title": "The Awkward Office AI Presentation",
+    "section": "Explaining the AI tool",
+    "script": "Howard  And that’s how it works.\nCoworker  How does the AI tool work?\nHoward  I tell it what to check. It checks.\nCoworker  Right. But how?\nHoward  I used to do it. Nobody raised a hand.\nShe lowers her hand. A coworker across the table studies his notes.",
+    "takes": [
+      {
+        "id": "10",
+        "label": "Original",
+        "name": "The Awkward Office AI Presentation_original.mp4",
+        "duration": 14.46,
+        "date": 1797283851151
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s15",
+    "title": "Nobody Raised a Hand",
+    "section": "Explaining the AI tool",
+    "script": "Combined version. Only Maya raises her hand.\nHoward  And that’s how it works.\nMaya  How does the AI tool work?\nHoward  I tell it what to check. It checks it.\nMaya  Right. But how?\nHoward  That’s the part I hired it for.\nMaya  We’re just curious.\nHoward  I used to do it. Nobody raised a hand.\nMaya slowly lowers her hand. Howard waits for the next question.",
+    "takes": [
+      {
+        "id": "9",
+        "label": "Original",
+        "name": "Nobody Raised a Hand_original.mp4",
+        "duration": 15.17,
+        "date": 1797283861136
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s16",
+    "title": "From Memory",
+    "section": "Weekly updates",
+    "script": "Coworker  Anything new for the weekly update?\nHoward  Same project? This is our fourth meeting.\nCoworker  Okay. What can you do now that you couldn’t do Monday?\nHoward  Give this update from memory.\nHe hands her his notes and leaves. She starts writing his answer and stops mid-word.",
+    "takes": [
+      {
+        "id": "1",
+        "label": "Original",
+        "name": "Awkward Weekly Office Update_original.mp4",
+        "duration": 13.75,
+        "date": 1797283809168
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s17",
+    "title": "On One Foot",
+    "section": "Weekly updates",
+    "script": "Coworker  Howard, what’ve you got for the weekly update?\nHoward  Same project. Fourth meeting this week.\nCoworker  Come on. Can’t you give me something new?\nHoward  I can give it standing on one foot.\nHe lifts one shoe, puts it down and leaves. She looks at the spot where his foot was.",
+    "takes": [
+      {
+        "id": "17",
+        "label": "Original",
+        "name": "The One Foot Office Update_original.mp4",
+        "duration": 13.75,
+        "date": 1797283819539
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s18",
+    "title": "Three Bullet Points",
+    "section": "Weekly updates",
+    "script": "Coworker  Howard, I need three bullets for the project update.\nHoward  Three?\nCoworker  What we finished, what we’re doing now, and what’s coming up.\nHoward  Last meeting. This meeting. Next meeting.\nHe leaves. She checks the three empty bullets, then clicks her pen shut.",
+    "takes": [
+      {
+        "id": "7",
+        "label": "Original",
+        "name": "Howard's Three Bullet Update_original.mp4",
+        "duration": 12.33,
+        "date": 1797283829895
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s19",
+    "title": "Weekend Plans",
+    "section": "Monday morning office logic",
+    "script": "Monday Morning Office Logic, the 15-second cut.\nHoward  Any big plans for the weekend?\nCoworker  Howard, it’s Monday.\nHoward  Sure. Get back to me by Thursday.\nHe nods and leaves. She looks down at her coffee, wondering if she just got an assignment.",
+    "takes": [
+      {
+        "id": "37",
+        "label": "15-second cut",
+        "name": "Monday Morning Office Logic - 15 second cut.mp4",
+        "duration": 15.0,
+        "date": 1796869317249
+      },
+      {
+        "id": "8",
+        "label": "Original",
+        "name": "Monday Morning Office Logic_original.mp4",
+        "duration": 8.08,
+        "date": 1797283723206
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s20",
+    "title": "The Email",
+    "section": "Monday morning office logic",
+    "script": "Extended version of Weekend Plans.\nHoward  Any plans for the weekend?\nCoworker  Howard, it’s Monday.\nHoward  Okay. Get back to me Thursday.\nCoworker  Do you need that in writing?\nHoward  An email’s fine.\nHoward walks away. She starts to call after him, then looks down at her coffee.",
+    "takes": [
+      {
+        "id": "25",
+        "label": "Original",
+        "name": "Weekend Plans on a Monday_original.mp4",
+        "duration": 11.63,
+        "date": 1797283733402
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s21",
+    "title": "Mark Me Optional",
+    "section": "Monday morning office logic",
+    "script": "Howard  Any weekend plans?\nCoworker  Lunch with my sister. You should come.\nHoward  What time?\nCoworker  Noon. She’d love to meet you.\nHoward  Is noon firm?\nCoworker  Howard, it’s tacos. Come whenever.\nHoward  I’ll mark myself optional.\nHe picks up his coffee and leaves. She still has no idea if he’s coming to lunch.",
+    "takes": [
+      {
+        "id": "4",
+        "label": "Original",
+        "name": "Howard Marks Himself Optional_original.mp4",
+        "duration": 13.76,
+        "date": 1797283742745
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s22",
+    "title": "Happy Birthday, You Too",
+    "section": "Break-room celebrations",
+    "script": "Coworker  Happy birthday, Howard.\nHoward  Thanks, you too.\nHoward looks down at the candle on his cupcake.\nHoward  When’s yours?\nCoworker  November.\nHoward  Good. Then we’re all set.\nHe leaves with the cupcake. She nearly says thanks.",
+    "takes": [
+      {
+        "id": "11",
+        "label": "Gray cardigan",
+        "name": "The Birthday Autopilot Mistake_original.mp4",
+        "duration": 8.08,
+        "date": 1797283688270
+      },
+      {
+        "id": "12",
+        "label": "Tan blazer",
+        "name": "The Classic Birthday Autopilot Fail_original.mp4",
+        "duration": 8.08,
+        "date": 1797283700808
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s23",
+    "title": "The Birthday Card",
+    "section": "Break-room celebrations",
+    "script": "Howard  I spelled ‘birthday’ wrong.\nCoworker  Oh, nobody’s checking your spelling. It’s a nice card. Just sign your name under it.\nHoward  What’s Greg’s last name?\nCoworker  Mitchell. Why?\nHoward  No reason.\nHe caps the pen and leaves. She looks down at Greg’s signature.",
+    "takes": [
+      {
+        "id": "24",
+        "label": "Signature",
+        "name": "The Wrong Office Signature_original.mp4",
+        "duration": 12.33,
+        "date": 1797283778112
+      },
+      {
+        "id": "29",
+        "label": "Card blunder",
+        "name": "Howard's Birthday Card Blunder_original.mp4",
+        "duration": 14.46,
+        "date": 1797278297922
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s24",
+    "title": "You Win",
+    "section": "Break-room celebrations",
+    "script": "Coworker  Morning, Howard. How was your weekend?\nHoward  Replaced a shower curtain. Yours?\nCoworker  We got engaged! Look, he picked the ring himself.\nHoward  Well, you win.\nCoworker  It wasn’t a competition, Howard.\nHoward  Easy to say when you’ve won.\nHe leaves with his coffee. Her hand is still extended. She looks back at the ring.",
+    "takes": [
+      {
+        "id": "23",
+        "label": "White top",
+        "name": "The Weekend Competition Winner_original.mp4",
+        "duration": 15.17,
+        "date": 1797283766936
+      },
+      {
+        "id": "26",
+        "label": "Tan top",
+        "name": "Winner of the Weekend_original.mp4",
+        "duration": 15.17,
+        "date": 1797283753805
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s25",
+    "title": "The Shirt",
+    "section": "The shirt, the copier and the thermostat",
+    "script": "Howard  Hey, does this shirt look a little small on me?\nShe looks at the bottom button. Howard lets go of the hem.\nCoworker  Is it comfortable?\nHoward  I was fine till you asked.\nThey both take a sip of coffee.",
+    "takes": [
+      {
+        "id": "21",
+        "label": "Original",
+        "name": "The Struggling Bottom Button_original.mp4",
+        "duration": 9.51,
+        "date": 1797283671810
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s26",
+    "title": "Do You Have a Second?",
+    "section": "The shirt, the copier and the thermostat",
+    "script": "Howard  Hey, do you have a second?\nCoworker  Sure. What’s up?\nHoward takes a breath. Nothing comes out.\nHoward  I only practiced the ‘no worries’ part.\nThey stand by the copier, each waiting for the other to speak.",
+    "takes": [
+      {
+        "id": "6",
+        "label": "Original",
+        "name": "Howard Only Practiced No Worries_original.mp4",
+        "duration": 8.08,
+        "date": 1797283712834
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s27",
+    "title": "I Missed an Email",
+    "section": "The shirt, the copier and the thermostat",
+    "script": "His coworkers are shivering in coats and earmuffs. Howard tugs at his shirt collar.\nHoward  Is it hot in here, or is it just me?\nCoworker  Howard. Look around. What does it tell you when everybody in the office is wearing a coat?\nHoward  I missed an email.\nHe heads back to his office. She raises a gloved finger, then lowers it onto the keyboard.",
+    "takes": [
+      {
+        "id": "5",
+        "label": "Original",
+        "name": "Howard Missed The Memo_original.mp4",
+        "duration": 14.46,
+        "date": 1797283797878
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s28",
+    "title": "The Door Hold",
+    "section": "The door hold and its alternate ending",
+    "script": "Howard holds the door for someone far down the sidewalk. He waves.\nHoward  Oh. You are quite a ways out.\nHoward  That wave really committed me.\nThe passerby starts jogging.\nHoward  Oh, you don’t have to jog!\nHe gives a thumbs-up, realizes that looks encouraging and lowers his thumb.\nHoward  Okay. That jog is on me.\nThe passerby takes the other entrance.\nHoward  Oh. You needed that one.\nHoward  Well, if you ever need this one, it works.\nHoward steps inside and lets the door close behind him.",
+    "takes": [],
+    "status": "draft"
+  },
+  {
+    "id": "s29",
+    "title": "Held It for Everybody but Me",
+    "section": "The door hold and its alternate ending",
+    "script": "Alternate ending to The Door Hold.\nThe woman is inside. Howard is outside. The door clicks shut just as he reaches for it.\nHe holds his hand in the air for three seconds, then lowers it and gives a small, embarrassed smile.\nHoward  Held it for everybody but me.\nHe opens the door again and walks in. Cut on the second click.",
+    "takes": [],
+    "status": "draft"
+  },
+  {
+    "id": "s30",
+    "title": "The Wave",
+    "section": "The lobby and the conference room",
+    "script": "Howard waves back. He realizes the wave was meant for the man behind him.\nHoward  Oh. You meant him.\nHoward  Sorry, could you wave at me real quick?\nHe waits two seconds. The person obliges. He returns the wave.\nHoward  Thank you. That’s the one I was waving back at.\nHoward  I was just early.",
+    "takes": [],
+    "status": "draft"
+  },
+  {
+    "id": "s31",
+    "title": "Why Doesn’t Anybody Like Howard?",
+    "section": "The lobby and the conference room",
+    "script": "November office sketch. Howard sits between two coworkers at the conference table.\nHoward  Why doesn’t anybody like me? I’m delightful.\nCoworker  You held a meeting called ‘Stop Being Idiots.’\nHoward  And attendance was excellent.\nCoworker  Then you laughed during someone’s performance review.\nHoward  Sorry. The word ‘performance’ got me.\nCoworker  Howard, you’re a nice guy. Your delivery’s a disaster.\nHoward  Fine. I’ll attend sensitivity training.\nCoworker  Good.\nHoward  As the instructor.",
+    "takes": [
+      {
+        "id": "36",
+        "label": "Original",
+        "name": "Why_Doesn't_Anybody_Like_Howard_Blue_Shirt_Patriot_Fixed_Office_Wide_Shot.mp4",
+        "duration": 30.32,
+        "date": 1794004459709
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s32",
+    "title": "Out of Office",
+    "section": "Five original short drafts",
+    "script": "Coworker  Your out-of-office is on.\nHoward  I know.\nCoworker  You’re sitting right here.\nHoward  It’s more of a mood.",
+    "takes": [
+      {
+        "id": "30",
+        "label": "Mood version",
+        "name": "Out of Office take 3 (Claude).mp4",
+        "duration": 12.52,
+        "date": 1797280058549
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s33",
+    "title": "Fewer Meetings",
+    "section": "Five original short drafts",
+    "script": "Howard  I set up a meeting about having fewer meetings.\nCoworker  When is it?\nHoward  Every Tuesday.",
+    "takes": [],
+    "status": "draft"
+  },
+  {
+    "id": "s34",
+    "title": "The Dashboard",
+    "section": "Five original short drafts",
+    "script": "Coworker  What’s the dashboard telling us?\nHoward  Everything’s green.\nCoworker  So everything’s fine?\nHoward  I said green.",
+    "takes": [],
+    "status": "draft"
+  },
+  {
+    "id": "s35",
+    "title": "Reply All",
+    "section": "Five original short drafts",
+    "script": "Coworker  Did you reply-all to the whole company?\nHoward  Just to say thanks.\nCoworker  To nine hundred people.\nHoward  They all helped.",
+    "takes": [
+      {
+        "id": "31",
+        "label": "Thanks version",
+        "name": "Reply All - deadpan with awkward silence (Claude).mp4",
+        "duration": 14.2,
+        "date": 1797281679838
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s36",
+    "title": "Friday Howard vs. Monday Howard",
+    "section": "Five original short drafts",
+    "script": "Friday  I’ll do it Monday.\nMonday  You said that Friday.\nFriday  And I meant it. On Friday.",
+    "takes": [],
+    "status": "draft"
+  },
+  {
+    "id": "s37",
+    "title": "Circle Back",
+    "section": "Additional sketches",
+    "script": "Manager  Howard, can we circle back on the budget?\nHoward  We circled back on it last week.\nManager  Okay. And the week before that?\nHoward  We circled back on it then too.\nManager  So where are we with it?\nHoward  At this point, I think we’re just circling.\nThe manager takes a moment to consider that. Howard waits.",
+    "takes": [
+      {
+        "id": "2",
+        "label": "Original",
+        "name": "Circling Back To Nowhere_original.mp4",
+        "duration": 15.17,
+        "date": 1797283938779
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s38",
+    "title": "Three Howards",
+    "section": "Additional sketches",
+    "script": "Original  I’m the original Howard. I started all this.\nUpgrade  And I was the upgrade Howard. Family approved.\nNew Howard  Well, gentlemen, I’ve got news. You’re both officially retired.\nThe three Howards stand side by side for the handoff.",
+    "takes": [
+      {
+        "id": "35",
+        "label": "Original",
+        "name": "Three Howards _ New Original Upgrade Retirement Opening_original.mp4",
+        "duration": 12.33,
+        "date": 1797278424291
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s39",
+    "title": "Heroic Lizard Roadside Rescue",
+    "section": "Additional sketches",
+    "script": "Howard  Hang on, little buddy. Let’s get you somewhere safe.\nHoward kneels in the road, scoops up the lizard and carries it away.",
+    "takes": [
+      {
+        "id": "27",
+        "label": "Original",
+        "name": "Heroic Lizard Roadside Rescue_original.mp4",
+        "duration": 8.08,
+        "date": 1797278437963
+      }
+    ],
+    "status": "review"
+  }
+];
