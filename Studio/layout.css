@@ -337,13 +337,13 @@ select.control {
     width: calc(100% - 146px);
   }
   #hero {
-    height: 350px;
+    height: clamp(350px, 56.25vw + 143px, 490px);
     border-radius: 14px;
   }
   .scene .poster,
   .scene video {
     width: 100%;
-    height: 68%;
+    height: calc(100% - 140px);
     object-position: 50% 38%;
   }
   .scene:after {
@@ -560,15 +560,26 @@ select.control {
 .dialog-bar .liked {
   color: #ff839c;
 }
+@media (min-width: 851px) {
+  #hero {
+    height: auto;
+    aspect-ratio: 3.33;
+    min-height: 278px;
+  }
+  .scene .poster,
+  .scene video {
+    width: 62%;
+  }
+}
 .scene:after {
   background:
     linear-gradient(
       90deg,
       #1c1f26 0%,
-      #1c1f26 29%,
-      rgba(28, 31, 38, 0.92) 33%,
-      rgba(28, 31, 38, 0.58) 41%,
-      rgba(23, 25, 29, 0.08) 52%,
+      #1c1f26 38%,
+      rgba(28, 31, 38, 0.9) 40%,
+      rgba(28, 31, 38, 0.47) 45%,
+      rgba(23, 25, 29, 0.04) 53%,
       transparent 71%
     ),
     linear-gradient(0deg, #080a109c, transparent 38%);
@@ -581,6 +592,7 @@ select.control {
   .scene .poster,
   .scene video {
     object-position: center var(--focus);
+    width: 67%;
   }
 }
 @media (max-width: 660px) {
@@ -595,7 +607,11 @@ select.control {
     display: none;
   }
   .scene:after {
-    background: linear-gradient(0deg, #1b1d23 10%, #1b1d23 31%, rgba(27, 29, 35, 0.8) 42%, transparent 70%);
+    background: linear-gradient(0deg, #1b1d23 140px, rgba(27, 29, 35, 0.84) 161px, transparent 217px);
+  }
+  .scene .poster,
+  .scene video {
+    width: 100%;
   }
   .board .column {
     height: max(350px, calc(100dvh - 245px));
