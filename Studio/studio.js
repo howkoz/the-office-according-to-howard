@@ -217,7 +217,7 @@ function spotlight() {
   hero.dataset.clip = id + t.id;
   hero.innerHTML = `<div class="scene" data-id="${id}" style="--focus:${focus}">
  <img class="poster" alt="" src="${frame(t)}">
- <video muted loop playsinline preload="none" src="${videoUrl(t)}" aria-hidden="true"></video>
+ <video muted playsinline preload="none" src="${videoUrl(t)}" aria-hidden="true"></video>
  <div class="hero-text"><div class="eyebrow"><i class="equalizer"><b></b><b></b><b></b><b></b></i>Spotlight</div>
  <h2 class="hero-title ${s.title.length > 15 ? "long" : ""}">${esc(s.title)}</h2>
  <p class="quote">${s.customTitle ? "" : line}</p>
@@ -226,7 +226,14 @@ function spotlight() {
  ${mark("ChevronLeft", "back", "Previous featured skit")}${mark("ChevronRight", "next", "Next featured skit")}</div>${mark("Pause", "motion", "Pause preview", "motion glass")}`;
   const v = hero.querySelector("video");
   v.onplaying = () => v.classList.add("playing");
+  v.onended = () => {
+    if (!hero.contains(v)) return;
+    featured++;
+    delete hero.dataset.clip;
+    spotlight();
+  };
   v.onerror = () => {
+    if (!hero.contains(v)) return;
     v.remove();
     hero.querySelector(".motion")?.remove();
   };
