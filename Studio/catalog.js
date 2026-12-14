@@ -600,5 +600,85 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s40",
+    "title": "The Baby Pictures",
+    "section": "Pictures, secrets and smiles",
+    "script": "Sarah  Want to see a picture of my son?\nHoward  Sure.\nSarah  This is him at six months.\nHoward  Cute.\nSarah  And here he is at seven months.\nHoward  Sarah, how old is he now?\nSarah  Thirty-four.\nHoward pulls up a chair and settles in.",
+    "takes": [
+      {
+        "id": "38",
+        "label": "Original",
+        "name": "The Thirty-Four Year Old Baby_original.mp4",
+        "duration": 13.75,
+        "date": 1797287123119
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s41",
+    "title": "The Secret",
+    "section": "Pictures, secrets and smiles",
+    "script": "Sarah  Howard, can you keep a secret?\nHoward  Of course.\nSarah  I’m interviewing with another company.\nHoward  Oh, thank God.\nSarah  Why?\nHoward  I’ve been dying to talk to somebody about it.\nHoward walks off. Sarah looks across the break room.",
+    "takes": [
+      {
+        "id": "39",
+        "label": "Original",
+        "name": "Awkward Break Room Confessions_original.mp4",
+        "duration": 12.33,
+        "date": 1797287348419
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s42",
+    "title": "The Smile",
+    "section": "Pictures, secrets and smiles",
+    "script": "Sarah  You know, Howard, we’ve worked together for three years.\nHoward  That’s right.\nSarah  I don’t think I’ve ever seen you smile.\nHoward  We leave through different doors.\nHoward goes back to work. Sarah stands there with her folder.",
+    "takes": [
+      {
+        "id": "40",
+        "label": "Original",
+        "name": "The Different Doors Philosophy_original.mp4",
+        "duration": 11.62,
+        "date": 1797287359708
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s43",
+    "title": "The Emergency Contact",
+    "section": "Emergency contacts and elevators",
+    "script": "Sarah  Howard, why am I your emergency contact?\nHoward  You answered your phone.\nSarah  We barely know each other.\nHoward  You answered on the first ring.\nSarah  Was that a test?\nHoward  You were the only one who passed.\nSarah looks down at her phone as Howard walks away.",
+    "takes": [
+      {
+        "id": "41",
+        "label": "Original",
+        "name": "The Emergency Contact Test_original.mp4",
+        "duration": 15.17,
+        "date": 1797287387164
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s44",
+    "title": "The Elevator",
+    "section": "Emergency contacts and elevators",
+    "script": "Sarah  Howard, come on. There’s plenty of room.\nHoward  I know.\nSarah  Are you waiting for somebody?\nHoward  No.\nSarah  Then what are you waiting for?\nHoward  For you to go.\nHoward waits outside as the doors slide shut.",
+    "takes": [
+      {
+        "id": "42",
+        "label": "Original",
+        "name": "The Awkward Elevator Standoff_original.mp4",
+        "duration": 11.62,
+        "date": 1797287415368
+      }
+    ],
+    "status": "review"
   }
 ];

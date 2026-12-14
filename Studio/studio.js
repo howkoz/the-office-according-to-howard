@@ -33,11 +33,11 @@ const features = [
   ["s37", "“At this point, I think we’re just circling.”", "38%"],
 ];
 const order = [
-  1, 8, 19, 9, 15, 4, 3, 27, 18, 24, 2, 37, 5, 6, 7, 10, 20, 25, 38, 13, 26, 17, 16, 14, 21, 23, 22, 31, 35,
+  40, 41, 42, 43, 44, 1, 8, 19, 9, 15, 4, 3, 27, 18, 24, 2, 37, 5, 6, 7, 10, 20, 25, 38, 13, 26, 17, 16, 14, 21, 23, 22, 31, 35,
   32, 39, 11, 12, 28, 29, 30, 33, 34, 36,
 ].map((n) => "s" + n);
 const reduced = matchMedia("(prefers-reduced-motion:reduce)");
-const initialFavorites = new Set(["s6", "s3", "s2", "s8", "s27"]);
+const initialFavorites = new Set(["s6", "s3", "s2", "s8", "s27", "s40", "s41"]);
 const withFavorites = (s) => ({ ...s, favorite: s.favorite ?? initialFavorites.has(s.id) });
 let current = location.hash === "#favorites" ? "favorite" : "all",
   layout = "grid",
@@ -610,7 +610,7 @@ function backup() {
   openDialog(
     `${topLine("Backup & restore")}<div class="form">
  <p>Your changes live in this browser on this computer. Keep the dashboard, Studio and Videos folders together.</p>
- <h3>Save a backup</h3><p>Save your scripts, favorites, status, notes and added clips in a JSON file. The original 37 videos stay in the Videos folder.</p>
+ <h3>Save a backup</h3><p>Save your scripts, favorites, status, notes and added clips in a JSON file. The original videos stay in the Videos folder.</p>
  <button class="btn primary" data-action="export">${icon("Download")}Download backup</button>
  <h3>Restore a backup</h3><p>Import a Skit Studio backup. Matching entries will use the saved version. Newer skits missing from the backup stay in your library.</p>
  <input id="restoreFile" class="control" type="file" accept=".json">

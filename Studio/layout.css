@@ -562,6 +562,7 @@ select.control {
 }
 @media (min-width: 851px) {
   #hero {
+    width: 100%;
     height: auto;
     aspect-ratio: 3.33;
     min-height: 278px;
