@@ -680,5 +680,85 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s45",
+    "title": "The Plant",
+    "section": "Office favors and advice",
+    "script": "Sarah  Howard, would you mind watering my plant while I'm gone?\nHoward  Of course.\nSarah  Just a little water every Friday.\nHoward  How long are you going to be gone?\nSarah  I'm retiring.\nSarah walks away. Howard studies his new plant.",
+    "takes": [
+      {
+        "id": "43",
+        "label": "Original",
+        "name": "The Retirement Plant Favor_original.mp4",
+        "duration": 13.75,
+        "date": 1797289755925
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s46",
+    "title": "The Morning Walk",
+    "section": "Office favors and advice",
+    "script": "Sarah  My therapist suggested I take a short walk whenever someone irritates me.\nHoward  That's a great idea.\nSarah  I've already walked four miles today.\nHoward  You know what you should do?\nSarah immediately starts another walk. Howard watches her go.",
+    "takes": [
+      {
+        "id": "44",
+        "label": "Original",
+        "name": "Four Miles of Office Therapy_original.mp4",
+        "duration": 13.75,
+        "date": 1797289764789
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s47",
+    "title": "The Wedding Invitation",
+    "section": "Invitations, names and leftovers",
+    "script": "Sarah  Howard, you put \"maybe\" on my wedding invitation.\nHoward  I know.\nSarah  What are you waiting on?\nHoward  Greg.\nSarah  Are you riding together?\nHoward  No. If he doesn't go, I won't know anybody.\nSarah  You'll know me.\nHoward  You're gonna be busy.\nSarah looks down at her wedding invitation.",
+    "takes": [
+      {
+        "id": "45",
+        "label": "Original",
+        "name": "The Logic of a Maybe_original.mp4",
+        "duration": 15.17,
+        "date": 1797289775389
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s48",
+    "title": "Good Morning, Buddy",
+    "section": "Invitations, names and leftovers",
+    "script": "Sarah  Howard, why do you call everybody buddy?\nHoward  I'm terrible with names.\nSarah  Oh, come on. You know my name.\nHoward  Of course I do.\nSarah  What is it?\nSarah turns her badge around. Howard says nothing.",
+    "takes": [
+      {
+        "id": "46",
+        "label": "Original",
+        "name": "Howard Forgets A Simple Name_original.mp4",
+        "duration": 11.62,
+        "date": 1797289784207
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s49",
+    "title": "The Containers",
+    "section": "Invitations, names and leftovers",
+    "script": "Sarah  Howard, did you enjoy the lasagna I brought you?\nHoward  Very much.\nSarah  Could I get my container back?\nHoward  Of course.\nSarah  Could you point to yours?\nHoward waits with the drawer full of containers open.",
+    "takes": [
+      {
+        "id": "47",
+        "label": "Original",
+        "name": "Howard's Office Container Collection_original.mp4",
+        "duration": 11.62,
+        "date": 1797289796070
+      }
+    ],
+    "status": "review"
   }
 ];
