@@ -26,6 +26,8 @@ const sections = {
   ...statusNames,
 };
 const features = [
+  ["s40", "“Sarah, how old is he now?”", "12%"],
+  ["s41", "“Howard, can you keep a secret?”", "23%"],
   ["s6", "“Okay. Walk me through what happens next.”", "7%"],
   ["s3", "“I did once.”", "40%"],
   ["s9", "“I didn’t say that.”", "35%"],
