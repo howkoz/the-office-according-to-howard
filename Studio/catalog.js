@@ -760,5 +760,21 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s50",
+    "title": "The Good Samaritan",
+    "section": "Outside the office",
+    "script": "Howard  Come on, little buddy. You can't stay here. Somebody's gonna step on you.\nSarah  Good morning, Howard!\nHoward  Good morning, Sarah!\nA crunch. Howard stops and looks down at his shoe.",
+    "takes": [
+      {
+        "id": "48",
+        "label": "Original",
+        "name": "Howard and the Unfortunate Step_original.mp4",
+        "duration": 9.42,
+        "date": 1797290818844
+      }
+    ],
+    "status": "review"
   }
 ];
