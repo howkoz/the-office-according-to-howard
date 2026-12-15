@@ -856,5 +856,37 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s56",
+    "title": "The Empty Chair",
+    "section": "Lunch break",
+    "script": "Howard  Sarah, is anybody sitting here?\nSarah  No, please. I hate eating alone.\nHoward  Me too.\nSarah  You know, we should do this more often.\nHoward  Absolutely.\nHoward wheels the empty chair away. Sarah watches him go.",
+    "takes": [
+      {
+        "id": "54",
+        "label": "Original",
+        "name": "The Lunch Table Chair Mixup_original.mp4",
+        "duration": 10.21,
+        "date": 1797292797966
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s57",
+    "title": "Thanks for Asking",
+    "section": "Lunch break",
+    "script": "Howard  Sarah, would you mind if I heated up some fish?\nSarah  Honestly, I'd rather you didn't.\nHoward  Okay.\nSarah  I really appreciate you asking.\nThe microwave dings. Howard turns toward it.",
+    "takes": [
+      {
+        "id": "55",
+        "label": "Original",
+        "name": "Howard Heats the Office Fish_original.mp4",
+        "duration": 10.21,
+        "date": 1797292988858
+      }
+    ],
+    "status": "review"
   }
 ];
