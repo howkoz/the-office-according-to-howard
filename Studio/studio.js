@@ -37,7 +37,7 @@ const features = [
   ["s37", "“At this point, I think we’re just circling.”", "38%"],
 ];
 const order = [
-  50, 61, 60, 59, 58, 57, 56, 55, 54, 53, 52, 51, 46, 45, 47, 48, 49, 40, 41, 42, 43, 44, 1, 8, 19, 9, 15, 4, 3, 27, 18, 24, 2, 37, 5, 6, 7, 10, 20, 25, 38, 13, 26, 17, 16, 14, 21, 23, 22, 31, 35,
+  62, 50, 61, 60, 59, 58, 57, 56, 55, 54, 53, 52, 51, 46, 45, 47, 48, 49, 40, 41, 42, 43, 44, 1, 8, 19, 9, 15, 4, 3, 27, 18, 24, 2, 37, 5, 6, 7, 10, 20, 25, 38, 13, 26, 17, 16, 14, 21, 23, 22, 31, 35,
   32, 39, 11, 12, 28, 29, 30, 33, 34, 36,
 ].map((n) => "s" + n);
 const reduced = matchMedia("(prefers-reduced-motion:reduce)");
@@ -295,7 +295,7 @@ function results() {
           .replace(/[’‘]/g, "'")
           .includes(query)),
   );
-  const rank = (s) => current === "all" && s.id === "s50" ? -Infinity : (s.created ? -s.created : order.indexOf(s.id));
+  const rank = (s) => current === "all" && s.id === "s62" ? -Infinity : (s.created ? -s.created : order.indexOf(s.id));
   const modes = {
     studio: (a, b) => rank(a) - rank(b),
     newest: (a, b) => lastDate(b) - lastDate(a),

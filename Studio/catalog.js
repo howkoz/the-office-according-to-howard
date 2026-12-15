@@ -952,5 +952,21 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s62",
+    "title": "The Great Office Supply Heist",
+    "section": "Office supplies",
+    "script": "Howard  Sarah?\nHoward  That's nicer than mine.\nHoward  She's got the good keyboard, too.\nSarah  Howard, what are you doing?\nHoward  Looking for a piece of paper.\nSarah  There's one right there.\nHoward  Oh, found it.\nSarah  Need anything else?\nHoward  No, I think I'm good.\nHoward leaves with the mouse, keyboard and paper. Sarah sets down her mug and reaches for the monitor.",
+    "takes": [
+      {
+        "id": "60",
+        "label": "Clean Desk",
+        "name": "The Great Office Supply Heist - Clean Desk.mp4",
+        "duration": 15.08,
+        "date": 1797344202426
+      }
+    ],
+    "status": "review"
   }
 ];
