@@ -343,6 +343,14 @@ function refresh() {
   } else view.innerHTML = list.map(card).join("");
   if (board) all(".column").forEach((c) => (c.scrollTop = positions.get(c.dataset.column) || 0));
 }
+let previewsMuted = false;
+function updatePreviewSound(button, video, blocked = false) {
+  button.innerHTML = icon(video.muted ? "VolumeX" : "Volume2");
+  button.classList.toggle("enable-sound", blocked);
+  if (blocked) button.insertAdjacentHTML("beforeend", "<span>Enable sound</span>");
+  button.title = blocked ? "Enable sound and restart preview" : video.muted ? "Unmute previews" : "Mute previews";
+  button.setAttribute("aria-label", button.title);
+}
 function stopPreview() {
   clearTimeout(previewTimer);
   if (preview) {
@@ -380,7 +388,7 @@ library.addEventListener("pointerover", (e) => {
     if (!card.isConnected || !card.matches(":hover") || popup.open || document.hidden || dragging) return;
     const v = document.createElement("video");
     preview = v;
-    v.muted = true;
+    v.muted = previewsMuted;
     v.loop = true;
     v.playsInline = true;
     v.src = videoUrl(t);
@@ -397,8 +405,17 @@ library.addEventListener("pointerover", (e) => {
     v.onerror = cancel;
     cover.querySelector("img").after(v);
     media.insertAdjacentHTML("beforeend", mark("VolumeX", "preview-sound", "Unmute preview", "preview-sound glass"));
+    const sound = media.querySelector(".preview-sound");
+    updatePreviewSound(sound, v);
     syncHero();
-    v.play().catch(cancel);
+    v.play().catch((err) => {
+      if (preview !== v) return;
+      if (err.name !== "NotAllowedError" || v.muted) return cancel();
+      // A blocked first hover is not a user preference. Retry sound on the next card.
+      v.muted = true;
+      updatePreviewSound(sound, v, true);
+      v.play().catch(cancel);
+    });
   }, 250);
 });
 library.addEventListener("pointerout", (e) => {
@@ -866,10 +883,11 @@ async function click(e) {
       break;
     case "preview-sound":
       if (preview && b.closest(".card-media").contains(preview)) {
-        preview.muted = !preview.muted;
-        b.innerHTML = icon(preview.muted ? "VolumeX" : "Volume2");
-        b.title = preview.muted ? "Unmute preview" : "Mute preview";
-        b.setAttribute("aria-label", b.title);
+        previewsMuted = !preview.muted;
+        if (b.classList.contains("enable-sound")) preview.currentTime = 0;
+        preview.muted = previewsMuted;
+        updatePreviewSound(b, preview);
+        if (!preview.muted) preview.play().catch(() => {});
       }
       break;
     case "show-details":
