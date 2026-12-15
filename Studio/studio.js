@@ -49,7 +49,17 @@ let current = location.hash === "#favorites" ? "favorite" : "all",
   filterStatus = "",
   filterSection = "",
   onlyVideo = false;
-let items = catalog.map(withFavorites),
+// Keep the complete source catalog available for older backups.
+const retiredSkits = new Set([7,11,12,14,15,28,29,30,31,32,33,34,35,36,38,39].map(n => "s" + n));
+const retiredTakes = new Set(["12", "32", "33"]);
+function dashboardItems(rows) {
+  return rows.filter(s => !retiredSkits.has(s.id)).map(s => {
+    if (!s.takes.some(t => retiredTakes.has(t.id))) return s;
+    const takes = s.takes.filter(t => !retiredTakes.has(t.id));
+    return {...s, takes, pick: retiredTakes.has(s.pick) ? takes[0]?.id : s.pick};
+  });
+}
+let items = dashboardItems(catalog).map(withFavorites),
   featured = 0,
   paused = reduced.matches,
   db,
@@ -97,7 +107,14 @@ const heart = (s) =>
     s.favorite ? "Remove favorite" : "Add to favorites",
     (s.favorite ? "liked " : "") + "heart glass",
   );
-const frame = (t) => (t.blob ? t.poster : `Studio/frames/${t.id}.jpg`);
+const frame = (t) => t.blob ? t.poster : `Studio/frames/${t.id}.jpg` + (t.id === "7" ? "?v=bullets2" : "");
+document.addEventListener("error", ({target: img}) => {
+  if (!(img instanceof HTMLImageElement) || !img.closest(".cover, #hero") || img.dataset.retried || !img.src.includes("/Studio/frames/")) return;
+  img.dataset.retried = "true";
+  const url = new URL(img.src);
+  url.searchParams.set("retry", Date.now());
+  img.src = url.href;
+}, true);
 const videoUrl = (t) => {
   if (!t.blob) return "Videos/" + encodeURIComponent(t.name);
   if (!urls.has(t.id)) urls.set(t.id, URL.createObjectURL(t.blob));
@@ -140,7 +157,7 @@ function initStore() {
 }
 function applyUpdates(changes) {
   const map = new Map(items.map((s) => [s.id, s]));
-  changes.forEach((s) => map.set(s.id, s));
+  dashboardItems(changes).forEach((s) => map.set(s.id, s));
   items = [...map.values()];
 }
 async function save(changes) {
