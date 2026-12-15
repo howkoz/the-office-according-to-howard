@@ -37,7 +37,7 @@ const features = [
   ["s37", "“At this point, I think we’re just circling.”", "38%"],
 ];
 const order = [
-  61, 60, 59, 58, 57, 56, 55, 54, 53, 52, 51, 50, 46, 45, 47, 48, 49, 40, 41, 42, 43, 44, 1, 8, 19, 9, 15, 4, 3, 27, 18, 24, 2, 37, 5, 6, 7, 10, 20, 25, 38, 13, 26, 17, 16, 14, 21, 23, 22, 31, 35,
+  50, 61, 60, 59, 58, 57, 56, 55, 54, 53, 52, 51, 46, 45, 47, 48, 49, 40, 41, 42, 43, 44, 1, 8, 19, 9, 15, 4, 3, 27, 18, 24, 2, 37, 5, 6, 7, 10, 20, 25, 38, 13, 26, 17, 16, 14, 21, 23, 22, 31, 35,
   32, 39, 11, 12, 28, 29, 30, 33, 34, 36,
 ].map((n) => "s" + n);
 const reduced = matchMedia("(prefers-reduced-motion:reduce)");
@@ -266,15 +266,16 @@ new IntersectionObserver(([entry]) => {
   syncHero();
 }).observe($("#hero"));
 document.addEventListener("visibilitychange", syncHero);
-function card(s, i) {
-  const t = primary(s);
+function card(s, i, take) {
+  const t = take || primary(s);
   const count = s.takes.length;
   const caption =
+    take && count > 1 ? take.label :
     count > 1 ? `${count} takes` : s.section === "Five original short drafts" ? "Short draft" : "";
-  return `<article class="card" data-id="${s.id}" style="--delay:${Math.min(i, 9) * 24}ms" ${current === "board" ? 'draggable="true"' : ""}>
- <div class="card-media"><button class="cover" data-action="${t ? "play" : "open"}" aria-label="${t ? "Play" : "Read"} ${esc(s.title)}">
+  return `<article class="card" data-id="${s.id}" data-clip="${esc(t?.id || "")}" style="--delay:${Math.min(i, 9) * 24}ms" ${current === "board" ? 'draggable="true"' : ""}>
+ <div class="card-media"><button class="cover" data-action="${t ? "play" : "open"}" aria-label="${t ? "Play" : "Read"} ${esc(s.title)}${count > 1 ? " / " + esc(caption) : ""}">
  ${t ? `<img alt="" loading="lazy" draggable="false" src="${frame(t)}"><span class="play">${icon("Play", "filled")}</span><span class="duration">${duration(t)}</span>` : `<span class="script-art">${icon("FileText")}</span>`}
- ${caption ? `<span class="takes">${icon(count > 1 ? "Layers" : "FileText")}${caption}</span>` : ""}</button>
+ ${caption ? `<span class="takes">${icon(count > 1 ? "Layers" : "FileText")}${esc(caption)}</span>` : ""}</button>
  </div>${heart(s)}
  <div class="card-body"><button class="card-name" data-action="open" title="${esc(s.title)}">${esc(s.title)}</button>
  <button class="status" data-action="more">${dot(s.status)}${statusNames[s.status]}</button>${mark("Ellipsis", "more", "Options for " + s.title, "more")}</div>
@@ -288,13 +289,13 @@ function results() {
       (!filterSection || s.section === filterSection) &&
       (!onlyVideo || s.takes.length) &&
       (!query ||
-        [s.title, s.script, s.section, s.notes, ...s.takes.map((t) => t.name)]
+        [s.title, s.id === "s50" ? "lizard" : "", s.script, s.section, s.notes, ...s.takes.flatMap((t) => [t.name, t.label])]
           .join(" ")
           .toLowerCase()
           .replace(/[’‘]/g, "'")
           .includes(query)),
   );
-  const rank = (s) => (s.created ? -s.created : order.indexOf(s.id));
+  const rank = (s) => current === "all" && s.id === "s50" ? -Infinity : (s.created ? -s.created : order.indexOf(s.id));
   const modes = {
     studio: (a, b) => rank(a) - rank(b),
     newest: (a, b) => lastDate(b) - lastDate(a),
@@ -337,10 +338,22 @@ function refresh() {
     view.innerHTML = Object.entries(statusNames)
       .map(([key, title]) => {
         const rows = list.filter((s) => s.status === key);
-        return `<section class="column" data-column="${key}"><h3>${dot(key)}${title}<span class="push total">${rows.length}</span></h3>${rows.map(card).join("") || '<div class="empty">Drop a skit here</div>'}</section>`;
+        return `<section class="column" data-column="${key}"><h3>${dot(key)}${title}<span class="push total">${rows.length}</span></h3>${rows.map((s, i) => card(s, i)).join("") || '<div class="empty">Drop a skit here</div>'}</section>`;
       })
       .join("");
-  } else view.innerHTML = list.map(card).join("");
+  } else if (current === "all") {
+    // Keep one stored skit for notes and favorites, but expose every take in the library.
+    const entries = list.flatMap(s => {
+      const first = primary(s);
+      return [first, ...s.takes.filter(t => t !== first)].map(t => ({s, t}));
+    });
+    const sort = $("#sort").value;
+    if (sort === "newest") entries.sort((a,b) => (b.t?.date || b.s.created || 0) - (a.t?.date || a.s.created || 0));
+    if (sort === "length") entries.sort((a,b) => (b.t?.duration || 0) - (a.t?.duration || 0));
+    const videos = entries.filter(e => e.t).length;
+    $("#sectionTitle .total").textContent = list.length + " · " + videos + (videos === 1 ? " video" : " videos");
+    view.innerHTML = entries.map(({s,t}, i) => card(s, i, t)).join("");
+  } else view.innerHTML = list.map((s, i) => card(s, i)).join("");
   if (board) all(".column").forEach((c) => (c.scrollTop = positions.get(c.dataset.column) || 0));
 }
 let previewsMuted = false;
@@ -381,7 +394,7 @@ library.addEventListener("pointerover", (e) => {
     return;
   const cover = card.querySelector(".cover");
   const media = cover.parentElement;
-  const t = primary(item(card.dataset.id));
+  const t = item(card.dataset.id).takes.find(take => take.id === card.dataset.clip);
   if (!t) return;
   stopPreview();
   previewTimer = setTimeout(() => {
@@ -896,7 +909,7 @@ async function click(e) {
       break;
     case "play":
     case "open":
-      detail(id, act === "play");
+      detail(id, act === "play", b.closest(".card")?.dataset.clip || "");
       if (act === "play" && b.classList.contains("cover")) {
         popup.querySelector(".detail").classList.add("cinema");
         popup.querySelector('[data-action="edit"]').insertAdjacentHTML("beforebegin",
