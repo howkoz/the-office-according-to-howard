@@ -272,10 +272,10 @@ function card(s, i) {
   const caption =
     count > 1 ? `${count} takes` : s.section === "Five original short drafts" ? "Short draft" : "";
   return `<article class="card" data-id="${s.id}" style="--delay:${Math.min(i, 9) * 24}ms" ${current === "board" ? 'draggable="true"' : ""}>
- <button class="cover" data-action="${t ? "play" : "open"}" aria-label="${t ? "Play" : "Read"} ${esc(s.title)}">
+ <div class="card-media"><button class="cover" data-action="${t ? "play" : "open"}" aria-label="${t ? "Play" : "Read"} ${esc(s.title)}">
  ${t ? `<img alt="" loading="lazy" draggable="false" src="${frame(t)}"><span class="play">${icon("Play", "filled")}</span><span class="duration">${duration(t)}</span>` : `<span class="script-art">${icon("FileText")}</span>`}
  ${caption ? `<span class="takes">${icon(count > 1 ? "Layers" : "FileText")}${caption}</span>` : ""}</button>
- ${heart(s)}
+ </div>${heart(s)}
  <div class="card-body"><button class="card-name" data-action="open" title="${esc(s.title)}">${esc(s.title)}</button>
  <button class="status" data-action="more">${dot(s.status)}${statusNames[s.status]}</button>${mark("Ellipsis", "more", "Options for " + s.title, "more")}</div>
  </article>`;
@@ -346,45 +346,67 @@ function refresh() {
 function stopPreview() {
   clearTimeout(previewTimer);
   if (preview) {
-    preview.pause();
-    preview.remove();
+    const v = preview;
     preview = null;
+    const media = v.closest(".card-media");
+    media?.classList.remove("previewing");
+    media?.style.removeProperty("--played");
+    media?.querySelector(".preview-sound")?.remove();
+    v.onplaying = v.onerror = v.ontimeupdate = null;
+    v.pause();
+    v.removeAttribute("src");
+    v.load();
+    v.remove();
     syncHero();
   }
 }
 const library = $("#library");
 library.addEventListener("pointerover", (e) => {
-  const cover = e.target.closest(".cover");
+  const card = e.target.closest(".card");
   if (
-    !cover ||
-    cover.contains(e.relatedTarget) ||
+    !card ||
+    card.contains(e.relatedTarget) ||
     e.pointerType !== "mouse" ||
     reduced.matches ||
-    dragging ||
-    current === "board"
+    dragging
   )
     return;
-  const t = primary(item(cover.closest(".card").dataset.id));
+  const cover = card.querySelector(".cover");
+  const media = cover.parentElement;
+  const t = primary(item(card.dataset.id));
   if (!t) return;
   stopPreview();
   previewTimer = setTimeout(() => {
-    if (!cover.isConnected || popup.open) return;
+    if (!card.isConnected || !card.matches(":hover") || popup.open || document.hidden || dragging) return;
     const v = document.createElement("video");
     preview = v;
     v.muted = true;
     v.loop = true;
     v.playsInline = true;
     v.src = videoUrl(t);
-    v.onplaying = () => v.classList.add("loaded");
-    cover.prepend(v);
+    v.setAttribute("aria-hidden", "true");
+    v.onplaying = () => {
+      if (preview !== v) return;
+      v.classList.add("loaded");
+      media.classList.add("previewing");
+    };
+    v.ontimeupdate = () => {
+      if (v.duration) media.style.setProperty("--played", v.currentTime / v.duration);
+    };
+    const cancel = () => { if (preview === v) stopPreview(); };
+    v.onerror = cancel;
+    cover.querySelector("img").after(v);
+    media.insertAdjacentHTML("beforeend", mark("VolumeX", "preview-sound", "Unmute preview", "preview-sound glass"));
     syncHero();
-    v.play().catch(() => {});
-  }, 460);
+    v.play().catch(cancel);
+  }, 250);
 });
 library.addEventListener("pointerout", (e) => {
-  const el = e.target.closest(".cover");
+  const el = e.target.closest(".card");
   if (el && !el.contains(e.relatedTarget)) stopPreview();
 });
+document.addEventListener("visibilitychange", () => { if (document.hidden) stopPreview(); });
+library.addEventListener("pointercancel", stopPreview);
 library.addEventListener("dragstart", (e) => {
   const card = e.target.closest(".card");
   if (current !== "board" || !card) return;
@@ -842,9 +864,26 @@ async function click(e) {
     case "restore":
       await guard(restore);
       break;
+    case "preview-sound":
+      if (preview && b.closest(".card-media").contains(preview)) {
+        preview.muted = !preview.muted;
+        b.innerHTML = icon(preview.muted ? "VolumeX" : "Volume2");
+        b.title = preview.muted ? "Unmute preview" : "Mute preview";
+        b.setAttribute("aria-label", b.title);
+      }
+      break;
+    case "show-details":
+      popup.querySelector(".detail").classList.remove("cinema");
+      b.remove();
+      break;
     case "play":
     case "open":
       detail(id, act === "play");
+      if (act === "play" && b.classList.contains("cover")) {
+        popup.querySelector(".detail").classList.add("cinema");
+        popup.querySelector('[data-action="edit"]').insertAdjacentHTML("beforebegin",
+          mark("FileText", "show-details", "Show script and notes"));
+      }
       break;
     case "edit":
       await saveNotes();
