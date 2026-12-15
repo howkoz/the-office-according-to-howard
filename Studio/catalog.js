@@ -888,5 +888,69 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s58",
+    "title": "The Windshield",
+    "section": "Before and after work",
+    "script": "Sarah  Howard, that was so sweet of you to scrape my windshield.\nHoward  Oh, sure.\nSarah  You knew which car was mine?\nHoward  I didn't.\nSarah  When did you know?\nHoward  When my key wouldn't work.\nHoward looks down at the ice scraper.",
+    "takes": [
+      {
+        "id": "56",
+        "label": "Original",
+        "name": "The Ice Scraper Incident_original.mp4",
+        "duration": 13.75,
+        "date": 1797296279630
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s59",
+    "title": "Dinner Conversation",
+    "section": "Before and after work",
+    "script": "Sarah  My husband loves you.\nHoward  He's never met me.\nSarah  Every night at dinner I tell him what you did that day.\nHoward  What do you do when I'm on vacation?\nSarah  We eat in front of the TV.\nHoward pauses, doughnut in hand, and glances at Sarah.",
+    "takes": [
+      {
+        "id": "57",
+        "label": "Original",
+        "name": "The Office Dinner Table Talk_original.mp4",
+        "duration": 15.17,
+        "date": 1797296310658
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s60",
+    "title": "The Coat",
+    "section": "Heading home",
+    "script": "Sarah  Why do you always leave your coat on your chair?\nHoward  So people think I'm still here.\nSarah  But you are still here.\nHoward  I came back for my coat.\nHoward walks out again, leaving his coat on the chair.",
+    "takes": [
+      {
+        "id": "58",
+        "label": "Original",
+        "name": "The Illusion of Being Present_original.mp4",
+        "duration": 12.33,
+        "date": 1797296341409
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s61",
+    "title": "The Carpool",
+    "section": "Heading home",
+    "script": "Sarah  Howard, do you think I talk too much?\nHoward  Can I ask you something?\nSarah  Sure.\nHoward  What's my wife's name?\nSarah  I didn't know you were married.\nHoward  We've carpooled for six years, Sarah.\nSarah falls silent. Howard waits by the exit.",
+    "takes": [
+      {
+        "id": "59",
+        "label": "Original",
+        "name": "Six Years of Silent Carpooling_original.mp4",
+        "duration": 13.75,
+        "date": 1797296406995
+      }
+    ],
+    "status": "review"
   }
 ];
