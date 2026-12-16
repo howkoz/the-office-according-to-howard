@@ -1128,5 +1128,21 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s73",
+    "title": "The Silent Tally",
+    "section": "The silent tally",
+    "script": "Sarah  Thanks for covering for me yesterday.\nHoward  Of course.\nSarah  Did anybody ask where I was?\nHoward  No. No.\nSarah  I wonder how long I could have stayed home.\nHoward  I was really hoping we'd find out.\nGreg  Hey, Sarah, wasn't that meeting yesterday absolutely hilarious?\nSarah  Greg, I wasn't here yesterday.\nGreg  You weren't?\nSarah  No.\nGreg  Did you know Sarah wasn't here yesterday?\nHoward  That's one.\nHoward makes a tally mark on his notepad.",
+    "takes": [
+      {
+        "id": "71",
+        "label": "Original",
+        "name": "The Silent Tally Office Comedy_original.mp4",
+        "duration": 15.08,
+        "date": 1797463635537
+      }
+    ],
+    "status": "review"
   }
 ];
