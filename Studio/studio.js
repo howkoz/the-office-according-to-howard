@@ -381,6 +381,21 @@ function updatePreviewSound(button, video, blocked = false) {
   button.title = blocked ? "Enable sound and restart preview" : video.muted ? "Unmute previews" : "Mute previews";
   button.setAttribute("aria-label", button.title);
 }
+// Expand around the preview without pushing adjacent grid cells or clipping edge cards.
+function positionPreview(card) {
+  if (!library.classList.contains("grid")) return;
+  const box = card.getBoundingClientRect();
+  const left = document.querySelector("main").getBoundingClientRect().left + 10;
+  const right = document.documentElement.clientWidth - 10;
+  const growth = Math.min(.28, (right - left) / box.width - 1, (innerHeight - 20) / box.height - 1);
+  if (growth <= 0) return;
+  const anchor = (start, end, extra, min, max) =>
+    Math.max(0, Math.min(1, (start - min) / extra, Math.max(.5, 1 - (max - end) / extra))) * 100;
+  const x = anchor(box.left, box.right, box.width * growth, left, right);
+  const y = anchor(box.top, box.bottom, box.height * growth, 10, innerHeight - 10);
+  card.style.setProperty("--preview-origin", `${x}% ${y}%`);
+  card.style.setProperty("--preview-scale", 1 + growth);
+}
 function stopPreview() {
   clearTimeout(previewTimer);
   if (preview) {
@@ -425,6 +440,7 @@ library.addEventListener("pointerover", (e) => {
     v.setAttribute("aria-hidden", "true");
     v.onplaying = () => {
       if (preview !== v) return;
+      if (!v.classList.contains("loaded")) positionPreview(card);
       v.classList.add("loaded");
       media.classList.add("previewing");
     };

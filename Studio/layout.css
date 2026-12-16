@@ -698,3 +698,20 @@ select.control {
 .cinema #player > :not(video) {
   display: none;
 }
+
+/* Keep the entire shot and its controls together while the grid stays still. */
+@media (any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .grid .card {
+    transform-origin: var(--preview-origin, center);
+    transition: transform .2s ease, scale .2s cubic-bezier(.2,.75,.25,1),
+      box-shadow .2s, border-color .2s, z-index 0s .2s;
+    z-index: 0;
+  }
+  .grid .card:has(.card-media.previewing) {
+    z-index: 5;
+    transition-delay: 0s;
+    scale: var(--preview-scale, 1);
+    border-color: #656a74;
+    box-shadow: 0 12px 36px #0009, 0 3px 9px #0006;
+  }
+}
