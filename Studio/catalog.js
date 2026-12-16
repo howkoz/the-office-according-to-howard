@@ -968,5 +968,85 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s63",
+    "title": "The Lunch Delivery",
+    "section": "Lunch and a reference",
+    "script": "Sarah  Howard, your wife just called.\nHoward  Oh, yeah?\nSarah  She said you forgot your salad at home this morning.\nHoward  Yeah, I know.\nSarah  She's bringing it over.\nHoward  Did you tell her I was here?\nHoward lowers the cheeseburger into his desk drawer.",
+    "takes": [
+      {
+        "id": "61",
+        "label": "Original",
+        "name": "The Desk Drawer Cheeseburger_original.mp4",
+        "duration": 14.46,
+        "date": 1797460908059
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s64",
+    "title": "The Awkward Workplace Job Reference",
+    "section": "Lunch and a reference",
+    "script": "Sarah  Howard, did that company call you about my job application?\nHoward  Yesterday.\nSarah  What did they ask you?\nHoward  They asked if I'd hire you again.\nSarah  And what did you say?\nHoward  I said, 'Why? What's happened?'\nSarah slowly sits down. Howard waits for an answer.",
+    "takes": [
+      {
+        "id": "62",
+        "label": "Original",
+        "name": "The Awkward Workplace Job Reference_original.mp4",
+        "duration": 15.17,
+        "date": 1797460918583
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s65",
+    "title": "The Retirement Party",
+    "section": "Retirement and a haircut",
+    "script": "Sarah  Howard, are you coming to my retirement party on Friday?\nHoward  Absolutely.\nSarah  Really? I thought you hated office parties.\nHoward  I do.\nSarah  Well, that's very sweet of you.\nHoward  I came to your last one.\nHoward looks over the invitation.",
+    "takes": [
+      {
+        "id": "63",
+        "label": "Original",
+        "name": "The Repeat Retirement Guest_original.mp4",
+        "duration": 14.46,
+        "date": 1797460928833
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s66",
+    "title": "The Haircut",
+    "section": "Retirement and a haircut",
+    "script": "Howard  Sarah, did you get your hair cut?\nSarah  I did. You noticed?\nHoward  Yeah. It looks really nice.\nSarah  Howard, I got it cut three weeks ago.\nHoward  I know. It's starting to look really nice.\nSarah touches her hair. Howard takes a sip of coffee.",
+    "takes": [
+      {
+        "id": "64",
+        "label": "Original",
+        "name": "Howard's Awkward Office Compliment_original.mp4",
+        "duration": 14.46,
+        "date": 1797460938991
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s67",
+    "title": "The Company Photo",
+    "section": "The company photo",
+    "script": "Sarah  Howard, you can stop holding your stomach in.\nHoward  I know.\nSarah  She already took our picture.\nHoward  I know.\nSarah  Then what are you doing?\nHoward  I'm in the background of that one.\nHoward holds his pose while the photographer takes another picture.",
+    "takes": [
+      {
+        "id": "65",
+        "label": "Original",
+        "name": "The Perfect Background Pose_original.mp4",
+        "duration": 13.75,
+        "date": 1797460948525
+      }
+    ],
+    "status": "review"
   }
 ];
