@@ -1048,5 +1048,85 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s68",
+    "title": "The Good Samaritan Returns",
+    "section": "The window and the sick day",
+    "script": "Sarah  Howard, what are you doing?\nHoward  Trying to get this little guy back outside.\nSarah  Oh, that's sweet.\nHoward  There you go, buddy.\nHoward  The other one.\nHoward leans over to open the other window.",
+    "takes": [
+      {
+        "id": "66",
+        "label": "Original",
+        "name": "Howard and the Other Window_original.mp4",
+        "duration": 11.62,
+        "date": 1797462102115
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s69",
+    "title": "The Unnoticed Sick Day Experiment",
+    "section": "The window and the sick day",
+    "script": "Sarah  Thanks for covering for me yesterday.\nHoward  Of course.\nSarah  Did anybody ask where I was?\nHoward  No.\nSarah  Nobody?\nHoward  No.\nSarah  I wonder how long I could have stayed home.\nHoward  I was really hoping we'd find out.\nSarah looks down the hall. Howard gestures toward the door.",
+    "takes": [
+      {
+        "id": "67",
+        "label": "Original",
+        "name": "The Unnoticed Sick Day Experiment_original.mp4",
+        "duration": 14.46,
+        "date": 1797462114241
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s70",
+    "title": "The Employee Survey",
+    "section": "Friends and recommendations",
+    "script": "Sarah  That employee survey asked if I have a best friend at work.\nHoward  Yeah, I saw that.\nSarah  I actually put your name down.\nHoward  Oh, good. I put yours.\nSarah  Oh, Howard.\nHoward  They said they might check.\nSarah looks back at her phone. Howard goes back to his sandwich.",
+    "takes": [
+      {
+        "id": "68",
+        "label": "Original",
+        "name": "The Strategic Office Best Friend_original.mp4",
+        "duration": 15.17,
+        "date": 1797462124732
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s71",
+    "title": "The New Boss",
+    "section": "Friends and recommendations",
+    "script": "Sarah  Did you put in a good word for me with the new director?\nHoward  I did.\nSarah  What did you tell him?\nHoward  I said, 'Give her a chance. She'll grow on you.'\nSarah  And what did he say?\nHoward  How long?\nHoward waits with his pen poised over the notebook.",
+    "takes": [
+      {
+        "id": "69",
+        "label": "Original",
+        "name": "A Very Awkward Office Recommendation_original.mp4",
+        "duration": 15.17,
+        "date": 1797462134421
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s72",
+    "title": "The Presentation",
+    "section": "After the presentation",
+    "script": "Sarah  Howard, did anybody have any questions after I left?\nHoward  Just one.\nSarah  What was it?\nHoward  They wanted to know if you were coming back.\nSarah  What did you tell them?\nHoward  No.\nHoward  And there were a lot of questions.\nSarah sets the folder back down as Howard packs up.",
+    "takes": [
+      {
+        "id": "70",
+        "label": "Original",
+        "name": "Awkward Questions After the Meeting_original.mp4",
+        "duration": 15.17,
+        "date": 1797462145016
+      }
+    ],
+    "status": "review"
   }
 ];
