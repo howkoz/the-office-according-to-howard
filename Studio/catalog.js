@@ -1160,5 +1160,21 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s75",
+    "title": "Are You Listening to Me?",
+    "section": "Lunch in the break room",
+    "script": "Sarah  So I told them the biggest problem around here is communication.\nHoward  Sarah.\nSarah  And nobody ever says anything until it’s too late.\nHoward  Sarah.\nSarah  Hang on, let me finish.\nSarah  Howard, are you even listening to me?\nHoward  I have to go.\nHoward leaves while Sarah remains unaware of the cockroach on her arm.",
+    "takes": [
+      {
+        "id": "73",
+        "label": "Clean Cut",
+        "name": "Unnoticed Visitor in the Breakroom - Clean Cut.mp4",
+        "duration": 14.29,
+        "date": 1797495339466
+      }
+    ],
+    "status": "review"
   }
 ];
