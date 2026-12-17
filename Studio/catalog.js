@@ -1256,5 +1256,101 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s81",
+    "title": "Unplugged and Overheard",
+    "section": "Headphones and goodbyes",
+    "script": "Sarah  Are you sure Greg can't hear us?\nHoward  He's got those noise-canceling headphones on.\nSarah  Good. Because I think he's the most annoying person I've ever worked with.\nHoward  Yeah.\nGreg holds up the unplugged headphone cord.",
+    "takes": [
+      {
+        "id": "79",
+        "label": "Original",
+        "name": "Unplugged and Overheard_original.mp4",
+        "duration": 12.33,
+        "date": 1797519989665
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s82",
+    "title": "The Cost of Greg Leaving",
+    "section": "Headphones and goodbyes",
+    "script": "Sarah  We're collecting money for Greg's going-away present.\nHoward  How much?\nSarah  Whatever you're comfortable with.\nSarah  Wow. I didn't realize you liked Greg that much.\nHoward  When's he leaving?\nGreg stands up behind the partition. Howard goes back to his wallet.",
+    "takes": [
+      {
+        "id": "80",
+        "label": "Original",
+        "name": "The Cost of Greg Leaving_original.mp4",
+        "duration": 11.62,
+        "date": 1797520007165
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s83",
+    "title": "The Accidental Office Lunch Thief",
+    "section": "Lunch and a fire drill",
+    "script": "Sarah  Somebody's been stealing Greg's lunch out of the refrigerator.\nHoward  That's terrible.\nSarah  He's putting his name on everything now.\nHoward  Smart.\nSarah  What are you having?\nHoward  Apparently, Greg's.\nGreg sits down and holds out his hand.",
+    "takes": [
+      {
+        "id": "81",
+        "label": "Original",
+        "name": "The Accidental Office Lunch Thief_original.mp4",
+        "duration": 11.62,
+        "date": 1797520023160
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s84",
+    "title": "Greg Saves His Office Chair",
+    "section": "Lunch and a fire drill",
+    "script": "Sarah  Howard, come on. We're having a fire drill.\nHoward  I know.\nSarah  You're supposed to leave everything behind.\nHoward  I did.\nSarah  Where's Greg?\nHoward  He went back for something.\nGreg wheels his office chair down the hall.",
+    "takes": [
+      {
+        "id": "82",
+        "label": "Original",
+        "name": "Greg Saves His Office Chair_original.mp4",
+        "duration": 11.62,
+        "date": 1797520035670
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s85",
+    "title": "An Awkward Office Family Comparison",
+    "section": "Family and the office dog",
+    "script": "Sarah  Howard, did you show my sister that picture of Greg?\nHoward  I did.\nSarah  What did she say?\nHoward  She asked if he had a brother.\nSarah  He does.\nHoward  I showed her his picture, too.\nSarah  And?\nHoward  She asked if they had the same father.\nGreg turns from the coffee counter.",
+    "takes": [
+      {
+        "id": "83",
+        "label": "Original",
+        "name": "An Awkward Office Family Comparison_original.mp4",
+        "duration": 15.17,
+        "date": 1797520046768
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s86",
+    "title": "The Selective Office Service Dog",
+    "section": "Family and the office dog",
+    "script": "Sarah  Howard, you're not allowed to bring your dog to work.\nHoward  He's a service dog.\nSarah  Really? What does he do?\nHoward  He lets me know when someone's coming.\nSarah  He didn't do anything when I walked in.\nHoward  He likes you.\nHoward  Good boy.\nSarah turns to Greg. Howard pets the dog.",
+    "takes": [
+      {
+        "id": "84",
+        "label": "Original",
+        "name": "The Selective Office Service Dog_original.mp4",
+        "duration": 15.17,
+        "date": 1797520059848
+      }
+    ],
+    "status": "review"
   }
 ];
