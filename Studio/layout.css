@@ -716,17 +716,8 @@ select.control {
   }
 }
 
-/* Keep Greg visible at the left edge of the performance review. */
-@media (min-width: 661px) {
-  .scene[data-id="s74"] .hero-title { max-width: 13ch; text-wrap: balance; }
-  .scene[data-id="s74"]:after {
-    background: linear-gradient(90deg, #1c1f26 32%, transparent 42%),
-                linear-gradient(0deg, #080a109c, transparent 32%);
-  }
-  .scene[data-id="s74"] :is(video, .poster) {
-    width: 58%;
-    object-fit: contain;
-    object-position: right center;
-  }
-}
 .scene[data-id="s74"] video { transition: none; }
+@media (min-width: 661px) {
+  /* Keep the title clear of Greg as he rolls left. */
+  .scene[data-id="s74"] .hero-title { max-width: 13ch; text-wrap: balance; }
+}
