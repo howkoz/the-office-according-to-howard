@@ -1144,5 +1144,21 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s74",
+    "title": "The Performance Review",
+    "section": "The performance review",
+    "script": "Sarah  Howard, several employees have complained that you make them uncomfortable.\nHoward  Who?\nSarah  I can't disclose that information.\nHoward  Was it Greg?\nSarah  Howard, those complaints are anonymous.\nGreg silently rolls his chair away from Howard.",
+    "takes": [
+      {
+        "id": "72",
+        "label": "Original",
+        "name": "Howard's Awkward Performance Review_original.mp4",
+        "duration": 13.67,
+        "date": 1797472492699
+      }
+    ],
+    "status": "review"
   }
 ];
