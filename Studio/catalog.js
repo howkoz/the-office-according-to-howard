@@ -1176,5 +1176,85 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s76",
+    "title": "The Office Label Maker Heist",
+    "section": "Office supplies and training",
+    "script": "Sarah  Somebody's been taking office supplies home again.\nHoward  What'd they get this time?\nSarah  The label maker.\nHoward  I thought they were gonna start checking bags.\nSarah  They are.\nHoward  When?\nSarah  On our way out today.\nGreg slides his bag across the floor to Howard.",
+    "takes": [
+      {
+        "id": "74",
+        "label": "Original",
+        "name": "The Office Label Maker Heist_original.mp4",
+        "duration": 15.17,
+        "date": 1797496057240
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s77",
+    "title": "The CPR Demonstration",
+    "section": "Office supplies and training",
+    "script": "Sarah  Why are you using Greg for the CPR demonstration?\nHoward  He volunteered.\nSarah  Didn't we buy you one of those practice dummies?\nHoward  We did.\nSarah  Where is it?\nHoward  They're seeing if they can fix it.\nGreg sits straight up on the mat.",
+    "takes": [
+      {
+        "id": "75",
+        "label": "Original",
+        "name": "Howard's Unusual Office CPR Training_original.mp4",
+        "duration": 15.17,
+        "date": 1797496068201
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s78",
+    "title": "The Birthday Candle",
+    "section": "Cake and flowers",
+    "script": "Sarah  Howard, you didn't have to come in on your birthday.\nHoward  I feel a lot better.\nSarah  You sure?\nHoward  Yeah, I haven't had a fever in a while.\nSarah  How long?\nHoward  About forty minutes.\nHoward leans toward the cake. Greg intervenes.",
+    "takes": [
+      {
+        "id": "76",
+        "label": "Original",
+        "name": "Howard's Forty Minute Fever Break_original.mp4",
+        "duration": 15.17,
+        "date": 1797496079027
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s79",
+    "title": "The Reconciliation",
+    "section": "Cake and flowers",
+    "script": "Sarah  I've got some good news.\nHoward  What's that?\nSarah  My husband moved back in.\nHoward  Oh, that's great. Does Greg know?\nSarah  No. Why?\nHoward  No reason.\nGreg hands the roses to Howard.",
+    "takes": [
+      {
+        "id": "77",
+        "label": "Original",
+        "name": "Unexpected Flowers for Howard_original.mp4",
+        "duration": 15.17,
+        "date": 1797496196418
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s80",
+    "title": "The Ride Home",
+    "section": "The ride home",
+    "script": "Sarah  You're still driving Greg home?\nHoward  Yeah, we're leaving now.\nSarah  How was your eye appointment?\nHoward  Fine.\nSarah  Did they dilate your eyes?\nHoward  Yeah. Why?\nSarah  Can you see okay?\nHoward  Is that you, Sarah?\nHoward turns toward Greg in his sunglasses.",
+    "takes": [
+      {
+        "id": "78",
+        "label": "Original",
+        "name": "Howard's Dilated Office Departure_original.mp4",
+        "duration": 15.17,
+        "date": 1797496303667
+      }
+    ],
+    "status": "review"
   }
 ];

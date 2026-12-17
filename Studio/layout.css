@@ -721,3 +721,12 @@ select.control {
   /* Keep the title clear of Greg as he rolls left. */
   .scene[data-id="s74"] .hero-title { max-width: 13ch; text-wrap: balance; }
 }
+
+/* Preserve Sarah's head and the bag at floor level in the same shot. */
+@media (min-width: 661px) {
+  .scene[data-id="s76"] :is(video, .poster) { width: 53%; }
+  .scene[data-id="s76"]:after {
+    background: linear-gradient(90deg, #1c1f26 47%, rgba(28,31,38,.47) 53%, transparent 61%),
+                linear-gradient(0deg, #080a104d, transparent 30%);
+  }
+}
