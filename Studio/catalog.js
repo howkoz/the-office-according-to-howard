@@ -1352,5 +1352,85 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s87",
+    "title": "The New Guy",
+    "section": "The new guy and the jackpot",
+    "script": "Sarah  Did you meet the new guy?\nHoward  Yeah. Really nice guy.\nSarah  He's actually your replacement.\nHoward  Oh.\nHoward  I just showed him where I take my naps.\nGreg opens the closet for the new guy.",
+    "takes": [
+      {
+        "id": "85",
+        "label": "Original",
+        "name": "The Replacement's New Nap Spot_original.mp4",
+        "duration": 11.62,
+        "date": 1797595131770
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s88",
+    "title": "The Lottery Pool",
+    "section": "The new guy and the jackpot",
+    "script": "Sarah  We won the office lottery pool.\nHoward  You're kidding. How much?\nSarah  Four hundred thousand dollars.\nHoward  That's incredible!\nSarah  You didn't put your five dollars in this week.\nHoward  You said you'd remind me.\nGreg quietly leaves with his lunch.",
+    "takes": [
+      {
+        "id": "86",
+        "label": "Original",
+        "name": "Missing the Office Jackpot_original.mp4",
+        "duration": 13.75,
+        "date": 1797595172713
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s89",
+    "title": "The Blood Drive",
+    "section": "Around the office",
+    "script": "Sarah  That was really nice of you to donate blood.\nHoward  Yeah, I'll probably do it again.\nSarah  Did you feel lightheaded afterward?\nHoward  A little.\nSarah  Did they give you anything?\nHoward  Greg's driving me home.\nGreg's arm drops over the side of the cot.",
+    "takes": [
+      {
+        "id": "87",
+        "label": "Original",
+        "name": "Greg Is Driving Me Home_original.mp4",
+        "duration": 14.46,
+        "date": 1797595186690
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s90",
+    "title": "The Cleaning Lady",
+    "section": "Around the office",
+    "script": "Sarah  Did you know she's been cleaning this office for twenty years?\nHoward  Really?\nSarah  Today's her last day.\nHoward  Oh, that's a shame.\nHoward  Is she coming back through here?\nThe vacuum goes quiet. Howard lifts his feet.",
+    "takes": [
+      {
+        "id": "88",
+        "label": "Original",
+        "name": "Awkward Office Farewell for Housekeeper_original.mp4",
+        "duration": 12.33,
+        "date": 1797595231102
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s91",
+    "title": "The Sympathy Card",
+    "section": "The sympathy card",
+    "script": "Sarah  Greg's grandmother passed away. Would you mind signing this?\nHoward  Oh, absolutely.\nSarah  Howard, why'd you put twenty dollars in there?\nHoward  How much is everybody else putting in?\nSarah closes the card. Howard reaches back into his wallet.",
+    "takes": [
+      {
+        "id": "89",
+        "label": "Original",
+        "name": "The Sympathy Card Misunderstanding_original.mp4",
+        "duration": 12.33,
+        "date": 1797595245781
+      }
+    ],
+    "status": "review"
   }
 ];
