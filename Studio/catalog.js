@@ -1448,5 +1448,85 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s93",
+    "title": "The Ugly Christmas Sweater",
+    "section": "Sweaters and Secret Santa",
+    "script": "Howard  Oh, you're definitely winning this year.\nSarah  Winning what?\nHoward  The ugly Christmas sweater contest.\nSarah  That's tomorrow.\nGreg quietly slips off his matching sweater.",
+    "takes": [
+      {
+        "id": "91",
+        "label": "Original",
+        "name": "The Ugly Sweater Contest Blunder_original.mp4",
+        "duration": 8.08,
+        "date": 1798169914071
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s94",
+    "title": "Secret Santa",
+    "section": "Sweaters and Secret Santa",
+    "script": "Sarah  Who'd you get for Secret Santa?\nHoward  Greg.\nSarah  What'd you get him?\nHoward  A twenty-five-dollar Amazon gift card.\nSarah  That's nice.\nHoward  He should like it. He gave it to me last year.\nGreg looks up from his desk.",
+    "takes": [
+      {
+        "id": "92",
+        "label": "Original",
+        "name": "The Secret Santa Regift Blunder_original.mp4",
+        "duration": 13.76,
+        "date": 1798169915071
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s95",
+    "title": "The Christmas Party",
+    "section": "The Christmas party and toy drive",
+    "script": "Sarah  Howard, have you met my husband?\nHoward  Oh yeah, absolutely.\nSarah  Really? Where?\nHoward  At last year's Christmas party.\nSarah  I wasn't married last year.\nHoward looks at Greg. Greg walks away.",
+    "takes": [
+      {
+        "id": "93",
+        "label": "Original",
+        "name": "The Awkward Office Christmas Party_original.mp4",
+        "duration": 10.21,
+        "date": 1798169916071
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s96",
+    "title": "The Toy Drive",
+    "section": "The Christmas party and toy drive",
+    "script": "Sarah  Howard, that's so sweet of you to participate in the toy drive.\nHoward  Oh, yeah.\nSarah  What'd you bring?\nHoward  Nothing yet.\nSarah  Then what are you doing?\nHoward  My grandson's been looking for one of these.\nHoward leaves with a toy truck from the donation box.",
+    "takes": [
+      {
+        "id": "94",
+        "label": "Original",
+        "name": "Howard Takes From The Box_original.mp4",
+        "duration": 14.46,
+        "date": 1798169917071
+      }
+    ],
+    "status": "review"
+  },
+  {
+    "id": "s97",
+    "title": "Christmas Dinner",
+    "section": "Christmas dinner",
+    "script": "Sarah  Are you spending Christmas alone this year?\nHoward  Probably.\nSarah  Well, you're more than welcome to have dinner with us.\nHoward  Really?\nSarah  Of course.\nHoward  Who's cooking?\nSarah  I am.\nHoward  I'll let you know.\nHoward takes a sip of coffee and walks away.",
+    "takes": [
+      {
+        "id": "95",
+        "label": "Original",
+        "name": "The Awkward Christmas Dinner Invite_original.mp4",
+        "duration": 13.76,
+        "date": 1798169918071
+      }
+    ],
+    "status": "review"
   }
 ];
