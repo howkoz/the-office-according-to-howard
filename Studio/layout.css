@@ -724,8 +724,8 @@ select.control {
 
 /* Preserve Sarah's head and the bag at floor level in the same shot. */
 @media (min-width: 661px) {
-  .scene:is([data-id="s76"],[data-id="s81"]) :is(video, .poster) { width: 53%; }
-  .scene:is([data-id="s76"],[data-id="s81"]):after {
+  .scene:is([data-id="s76"],[data-id="s81"],[data-id="s92"]) :is(video, .poster) { width: 53%; }
+  .scene:is([data-id="s76"],[data-id="s81"],[data-id="s92"]):after {
     background: linear-gradient(90deg, #1c1f26 47%, rgba(28,31,38,.47) 53%, transparent 61%),
                 linear-gradient(0deg, #080a104d, transparent 30%);
   }

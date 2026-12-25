@@ -1432,5 +1432,21 @@ const catalog = [
       }
     ],
     "status": "review"
+  },
+  {
+    "id": "s92",
+    "title": "The Christmas Bonus",
+    "section": "Christmas bonuses",
+    "script": "Sarah  I'm actually pretty happy with my Christmas bonus.\nHoward  Yeah, me too.\nSarah  What are you going to do with yours?\nHoward  Probably pay off my truck.\nSarah checks her envelope again. Greg turns his upside down and shakes it.",
+    "takes": [
+      {
+        "id": "90",
+        "label": "Original",
+        "name": "The Empty Christmas Bonus Envelope_original.mp4",
+        "duration": 11.63,
+        "date": 1798169919071
+      }
+    ],
+    "status": "review"
   }
 ];
